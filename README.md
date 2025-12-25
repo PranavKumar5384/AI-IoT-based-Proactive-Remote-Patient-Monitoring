@@ -1,143 +1,210 @@
-AI & IoT-Based Proactive Remote Patient Monitoring System
-📌 Overview
+# AI & IoT-Based Proactive Remote Patient Monitoring System
 
-This project focuses on building an AI and IoT-powered proactive remote patient monitoring system that continuously tracks patient health parameters using IoT sensors and applies AI techniques to analyze the data in real time. The system aims to detect potential health risks early and enable timely medical intervention.
+A prototype system that combines IoT sensing with AI/ML to enable continuous remote patient monitoring, real-time analytics, and proactive alerts for healthcare providers.
 
-It is designed to support remote healthcare, reduce hospital workload, and improve patient safety through intelligent monitoring.
+---
 
-🎯 Objectives
+## Table of Contents
 
-Continuous monitoring of patient vitals using IoT devices
+- [Overview](#overview)
+- [Key Objectives](#key-objectives)
+- [Features](#features)
+- [Architecture](#architecture)
+- [Tech Stack](#tech-stack)
+- [Quick Start](#quick-start)
+  - [Prerequisites](#prerequisites)
+  - [Backend Setup](#backend-setup)
+  - [Frontend Setup](#frontend-setup)
+- [Environment Variables & Security](#environment-variables--security)
+- [Usage](#usage)
+- [Development & Testing](#development--testing)
+- [Deployment](#deployment)
+- [Contributing](#contributing)
 
-Real-time data collection and processing
+---
 
-AI-based analysis to detect abnormal health patterns
+## Overview
 
-Early alerts for medical emergencies
+This project demonstrates a proactive remote patient monitoring system using:
 
-Secure and scalable system architecture
+- IoT sensors (heart rate, temperature, SpO2, etc.) to collect vitals
+- A backend service to ingest, store, process, and analyze data
+- AI/ML models for anomaly detection and early warning
+- A web-based dashboard to visualize patient data and alerts
 
-🧠 Key Features
+The goal is to support remote healthcare use cases, reduce hospital workload, and improve patient safety.
 
-📡 IoT sensor integration for health data collection
+---
 
-🤖 AI/ML models for anomaly detection and prediction
+## Key Objectives
 
-🌐 Web-based dashboard for visualization
+- Continuous, reliable collection of patient vitals using IoT devices
+- Real-time ingestion and processing of sensor data
+- AI-driven detection of abnormal vitals and predictive alerts
+- Secure storage and transmission of sensitive health data
+- Scalable architecture that can extend to many patients/devices
 
-⏱️ Real-time monitoring and alerts
+---
 
-🔐 Secure handling of sensitive medical data
+## Features
 
-🏗️ Project Architecture
-AI-IoT-based-Proactive-Remote-Patient-Monitoring/
-│
-├── backend/        # Server-side logic, APIs, AI processing
-├── frontend/       # Web interface (Vite-based frontend)
-├── models/         # Trained ML/AI models (if applicable)
-├── data/           # Sample or processed data
-├── docs/           # Documentation and reports
-├── .gitignore
-├── requirements.txt
-└── README.md
+- Integration hooks for IoT sensors (MQTT / HTTP)
+- Stream ingestion endpoints and data validation
+- Pretrained model placeholders for anomaly detection
+- Web dashboard for live charts, historical trends, and alerts
+- Notification hooks (email/SMS/push) for critical events
+- Example scripts to simulate sensor data
 
-🛠️ Tech Stack
-🔹 Frontend
+---
 
-Vite
+## Architecture
 
-HTML, CSS, JavaScript
+High level:
 
-React (if used)
+IoT Devices -> (MQTT/HTTP) -> Ingestion API (Backend) -> Processing & ML -> Database / Storage -> Dashboard (Frontend)
+                              └── Alerts / Notifications (Email/SMS/Push)
 
-🔹 Backend
+You can place an architecture diagram image in `docs/` and reference it here, e.g. `docs/architecture.png`.
 
-Python
+---
 
-Flask / FastAPI (if applicable)
+## Tech Stack
 
-🔹 AI / ML
+- Frontend: Vite, React, JavaScript/TypeScript, Charting libraries
+- Backend: Python (Flask or FastAPI), REST endpoints, MQTT support
+- AI/ML: NumPy, Pandas, scikit-learn / TensorFlow / PyTorch
+- Data storage: SQLite / PostgreSQL / Cloud storage (GCS)
+- Messaging: MQTT, HTTP, or WebSockets
+- Cloud: Google Cloud (example), or any cloud provider
 
-NumPy
+---
 
-Pandas
+## Quick Start
 
-Scikit-learn / TensorFlow / PyTorch (as used)
+### Prerequisites
 
-🔹 IoT & Cloud
+- Python 3.8+
+- Node.js 16+ and npm or pnpm
+- git
+- (Optional) MQTT broker (e.g., Mosquitto) for IoT integration
 
-IoT sensors (heart rate, temperature, etc.)
+### Backend Setup
 
-Google Cloud (for data processing / storage)
-
-MQTT / HTTP for communication (if used)
-
-⚙️ Installation & Setup
-1️⃣ Clone the repository
+1. Clone the repository
+```bash
 git clone https://github.com/PranavKumar5384/AI-IoT-based-Proactive-Remote-Patient-Monitoring.git
-cd AI-IoT-based-Proactive-Remote-Patient-Monitoring
+cd AI-IoT-based-Proactive-Remote-Patient-Monitoring/backend
+```
 
-2️⃣ Backend Setup
-cd backend
+2. Create and activate a virtual environment
+```bash
 python -m venv .venv
-source .venv/bin/activate   # Windows: .venv\Scripts\activate
+# macOS / Linux
+source .venv/bin/activate
+# Windows (PowerShell)
+.venv\Scripts\Activate.ps1
+```
+
+3. Install dependencies
+```bash
 pip install -r requirements.txt
+```
 
-
-Run backend:
-
+4. Set environment variables (see next section) and run
+```bash
 python app.py
+# or, if using FastAPI:
+uvicorn app:app --reload --host 0.0.0.0 --port 8000
+```
 
-3️⃣ Frontend Setup
+API will typically be available at http://localhost:8000 or http://localhost:5000 depending on framework.
+
+### Frontend Setup
+
+1. Open a new terminal and go to the frontend folder
+```bash
 cd frontend
 npm install
 npm run dev
+```
 
-🔐 Environment & Security
+2. By default Vite serves at http://localhost:5173 (or similar printed URL)
 
-⚠️ Important:
-Sensitive files such as service account keys, API tokens, and .env files are not included in this repository.
+---
 
-Create your own credentials locally
+## Environment Variables & Security
 
-Store secrets using environment variables
+Important: never commit secret keys or service account files.
 
-Never commit credentials to GitHub
+Example environment variables (store locally or in a secure secrets manager):
+```bash
+# Example .env
+FLASK_ENV=development
+SECRET_KEY="change_this_to_a_secure_value"
+DATABASE_URL="sqlite:///./db.sqlite3"
+MQTT_BROKER_URL="mqtt://localhost"
+GOOGLE_APPLICATION_CREDENTIALS="/path/to/gcloud-key.json"
+EMAIL_SMTP_SERVER="smtp.example.com"
+EMAIL_SMTP_USER="username"
+EMAIL_SMTP_PASSWORD="password"
+```
 
-Example:
+- For Google Cloud authentication set:
+```bash
+export GOOGLE_APPLICATION_CREDENTIALS="/path/to/key.json"
+```
+- Use environment variables or secret stores (Vault, Cloud Secret Manager) for production.
 
-export GOOGLE_APPLICATION_CREDENTIALS="path/to/key.json"
+---
 
-📊 Use Cases
+## Usage
 
-Remote monitoring of elderly or chronic patients
+- Simulate device data with provided sample scripts in `backend/scripts/` or `data/`.
+- Visit the frontend dashboard to view live streams, historical charts, and alerts.
+- Configure notification channels in backend config to receive email/SMS on critical events.
 
-Early detection of abnormal vitals
+---
 
-Home healthcare systems
+## Development & Testing
 
-Smart hospital monitoring solutions
+- Add unit tests to `backend/tests/` and run with pytest:
+```bash
+cd backend
+pytest
+```
+- Linting & formatting:
+```bash
+# example using flake8 and black
+black .
+flake8
+```
 
-🚀 Future Enhancements
+---
 
-Mobile application integration
+## Deployment
 
-Advanced predictive analytics
+- Backend can be containerized with Docker; create a Dockerfile and docker-compose to run backend, frontend, and DB.
+- For cloud deployment, consider Google Cloud Run / Cloud Run for Anthos, or Kubernetes for scaling.
+- Use CI/CD (GitHub Actions) to run tests and build containers.
 
-Wearable device support
+---
 
-Doctor & patient notification system
+## Future Work / Roadmap
 
-Blockchain-based medical data security
+- Mobile app integration (React Native / Flutter)
+- Advanced predictive models for early disease onset detection
+- Wearable device SDK integration (BLE)
+- Role-based access, audit trails, and HIPAA/GDPR compliance features
+- Blockchain-based tamper-evident logs for auditability
 
-👨‍🎓 Academic Relevance
+---
 
-This project is developed as part of a Major Project and demonstrates:
+## Contributing
 
-AI & ML application in healthcare
+Contributions are welcome. Suggested process:
 
-IoT-based real-time systems
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feat/my-feature`
+3. Commit changes and push: `git push origin feat/my-feature`
+4. Open a pull request describing your changes.
 
-Cloud integration
-
-Secure software development practices
