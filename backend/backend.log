@@ -1,0 +1,1281 @@
+2025-09-28 16:18:32,029 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 16:18:32,277 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vrish\Desktop\Major Project\backend\sample_bakcend_code.py", line 73, in <module>
+    model = load_model('lstm_model.h5')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 155, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\legacy\saving\saving_utils.py", line 146, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\legacy\saving\saving_utils.py", line 205, in _deserialize_nested_config
+    return deserialize_fn(config)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\saving\serialization_lib.py", line 575, in deserialize_keras_object
+    return deserialize_keras_object(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\saving\serialization_lib.py", line 678, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\saving\serialization_lib.py", line 810, in _retrieve_class_or_fn
+    raise TypeError(
+TypeError: Could not locate function 'mae'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'module': 'keras.metrics', 'class_name': 'function', 'config': 'mae', 'registered_name': 'mae'}
+
+2025-09-28 16:18:32,282 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 16:18:32,308 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.18:5000
+2025-09-28 16:18:32,308 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-28 16:18:32,326 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-09-28 16:18:37,389 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 16:18:37,470 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vrish\Desktop\Major Project\backend\sample_bakcend_code.py", line 73, in <module>
+    model = load_model('lstm_model.h5')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 155, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\legacy\saving\saving_utils.py", line 146, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\legacy\saving\saving_utils.py", line 205, in _deserialize_nested_config
+    return deserialize_fn(config)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\saving\serialization_lib.py", line 575, in deserialize_keras_object
+    return deserialize_keras_object(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\saving\serialization_lib.py", line 678, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vrish\AppData\Roaming\Python\Python312\site-packages\keras\src\saving\serialization_lib.py", line 810, in _retrieve_class_or_fn
+    raise TypeError(
+TypeError: Could not locate function 'mae'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'module': 'keras.metrics', 'class_name': 'function', 'config': 'mae', 'registered_name': 'mae'}
+
+2025-09-28 16:18:37,477 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 16:18:37,485 - werkzeug - WARNING -  * Debugger is active!
+2025-09-28 16:18:37,488 - werkzeug - INFO -  * Debugger PIN: 142-709-183
+2025-09-28 16:21:02,524 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:21:02] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2025-09-28 16:21:02,786 - __main__ - INFO - Dashboard summary requested
+2025-09-28 16:21:02,786 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:21:02] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 16:21:02,862 - __main__ - INFO - Dashboard summary requested
+2025-09-28 16:21:02,862 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:21:02] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 16:21:12,570 - __main__ - WARNING - Firebase fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 16:21:12,570 - __main__ - INFO - Using fallback patient data
+2025-09-28 16:21:12,570 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:21:12] "GET /api/patients HTTP/1.1" 200 -
+2025-09-28 16:21:12,964 - __main__ - WARNING - Firebase fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 16:21:12,964 - __main__ - INFO - Using fallback patient data
+2025-09-28 16:21:12,965 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:21:12] "GET /api/patients HTTP/1.1" 200 -
+2025-09-28 16:21:28,472 - __main__ - INFO - Threshold requested
+2025-09-28 16:21:28,472 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:21:28] "GET /api/settings/threshold HTTP/1.1" 200 -
+2025-09-28 16:21:28,777 - __main__ - INFO - Threshold requested
+2025-09-28 16:21:28,778 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:21:28] "GET /api/settings/threshold HTTP/1.1" 200 -
+2025-09-28 16:21:45,409 - __main__ - INFO - Dashboard summary requested
+2025-09-28 16:21:45,409 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:21:45] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 16:21:45,719 - __main__ - INFO - Dashboard summary requested
+2025-09-28 16:21:45,720 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:21:45] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 16:22:08,973 - __main__ - WARNING - Firebase fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 16:22:08,973 - __main__ - INFO - Using fallback patient data
+2025-09-28 16:22:08,974 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:22:08] "GET /api/patients HTTP/1.1" 200 -
+2025-09-28 16:22:09,352 - __main__ - WARNING - Firebase fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 16:22:09,352 - __main__ - INFO - Using fallback patient data
+2025-09-28 16:22:09,353 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:22:09] "GET /api/patients HTTP/1.1" 200 -
+2025-09-28 16:22:16,552 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:22:16] "OPTIONS /api/patients/patient_1 HTTP/1.1" 200 -
+2025-09-28 16:22:22,805 - __main__ - WARNING - Firebase vitals fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 16:22:22,805 - __main__ - INFO - Generated synthetic vitals data for patient patient_1
+2025-09-28 16:22:22,806 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:22:22] "GET /api/patients/patient_1/vitals HTTP/1.1" 200 -
+2025-09-28 16:22:23,004 - __main__ - WARNING - Firebase vitals fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 16:22:23,004 - __main__ - INFO - Generated synthetic vitals data for patient patient_1
+2025-09-28 16:22:23,005 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:22:23] "GET /api/patients/patient_1/vitals HTTP/1.1" 200 -
+2025-09-28 16:22:24,305 - __main__ - INFO - Dashboard summary requested
+2025-09-28 16:22:24,306 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:22:24] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 16:22:24,617 - __main__ - INFO - Dashboard summary requested
+2025-09-28 16:22:24,617 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 16:22:24] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 17:43:26,713 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 17:43:27,037 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 73, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 17:43:27,053 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 17:43:27,100 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.10:5000
+2025-09-28 17:43:27,101 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-28 17:43:27,104 - werkzeug - INFO -  * Restarting with stat
+2025-09-28 17:43:31,598 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 17:43:31,713 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 73, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 17:43:31,730 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 17:43:31,735 - werkzeug - WARNING -  * Debugger is active!
+2025-09-28 17:43:31,738 - werkzeug - INFO -  * Debugger PIN: 927-719-380
+2025-09-28 17:44:56,958 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:44:56] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2025-09-28 17:44:57,213 - __main__ - INFO - Dashboard summary requested
+2025-09-28 17:44:57,216 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:44:57] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 17:44:57,321 - __main__ - INFO - Dashboard summary requested
+2025-09-28 17:44:57,322 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:44:57] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 17:44:57,528 - __main__ - INFO - Dashboard summary requested
+2025-09-28 17:44:57,532 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:44:57] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 17:45:31,481 - __main__ - WARNING - Firebase fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 17:45:31,482 - __main__ - INFO - Using fallback patient data
+2025-09-28 17:45:31,483 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:45:31] "GET /api/patients HTTP/1.1" 200 -
+2025-09-28 17:45:31,556 - __main__ - WARNING - Firebase fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 17:45:31,557 - __main__ - INFO - Using fallback patient data
+2025-09-28 17:45:31,558 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:45:31] "GET /api/patients HTTP/1.1" 200 -
+2025-09-28 17:45:31,914 - __main__ - WARNING - Firebase fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 17:45:31,916 - __main__ - INFO - Using fallback patient data
+2025-09-28 17:45:31,918 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:45:31] "GET /api/patients HTTP/1.1" 200 -
+2025-09-28 17:46:00,128 - __main__ - WARNING - Firebase fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 17:46:00,129 - __main__ - INFO - Using fallback patient data
+2025-09-28 17:46:00,131 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:46:00] "GET /api/patients HTTP/1.1" 200 -
+2025-09-28 17:46:00,377 - __main__ - WARNING - Firebase fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 17:46:00,378 - __main__ - INFO - Using fallback patient data
+2025-09-28 17:46:00,379 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:46:00] "GET /api/patients HTTP/1.1" 200 -
+2025-09-28 17:46:00,492 - __main__ - WARNING - Firebase fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 17:46:00,493 - __main__ - INFO - Using fallback patient data
+2025-09-28 17:46:00,494 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:46:00] "GET /api/patients HTTP/1.1" 200 -
+2025-09-28 17:46:08,422 - __main__ - INFO - Dashboard summary requested
+2025-09-28 17:46:08,425 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:46:08] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 17:46:08,675 - __main__ - INFO - Dashboard summary requested
+2025-09-28 17:46:08,678 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:46:08] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 17:46:08,739 - __main__ - INFO - Dashboard summary requested
+2025-09-28 17:46:08,742 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:46:08] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 17:50:20,062 - werkzeug - INFO -  * Detected change in 'C:\\Users\\vemul\\Downloads\\Major Project\\Major Project\\backend\\sample_bakcend_code.py', reloading
+2025-09-28 17:50:23,700 - werkzeug - INFO -  * Restarting with stat
+2025-09-28 17:50:35,447 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 17:50:35,554 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 17:50:35,565 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 17:50:35,573 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 17:50:35,587 - werkzeug - WARNING -  * Debugger is active!
+2025-09-28 17:50:35,597 - werkzeug - INFO -  * Debugger PIN: 927-719-380
+2025-09-28 17:50:44,718 - werkzeug - INFO -  * Detected change in 'C:\\Users\\vemul\\Downloads\\Major Project\\Major Project\\backend\\sample_bakcend_code.py', reloading
+2025-09-28 17:50:45,467 - werkzeug - INFO -  * Restarting with stat
+2025-09-28 17:50:53,384 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 17:50:53,531 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 17:50:53,534 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 17:50:53,543 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 17:50:53,547 - werkzeug - WARNING -  * Debugger is active!
+2025-09-28 17:50:53,551 - werkzeug - INFO -  * Debugger PIN: 927-719-380
+2025-09-28 17:50:59,640 - werkzeug - INFO -  * Detected change in 'C:\\Users\\vemul\\Downloads\\Major Project\\Major Project\\backend\\sample_bakcend_code.py', reloading
+2025-09-28 17:51:00,841 - werkzeug - INFO -  * Restarting with stat
+2025-09-28 17:51:08,933 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 17:51:09,056 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 17:51:09,061 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 17:51:09,072 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 17:51:09,078 - werkzeug - WARNING -  * Debugger is active!
+2025-09-28 17:51:09,080 - werkzeug - INFO -  * Debugger PIN: 927-719-380
+2025-09-28 17:51:13,130 - werkzeug - INFO -  * Detected change in 'C:\\Users\\vemul\\Downloads\\Major Project\\Major Project\\backend\\sample_bakcend_code.py', reloading
+2025-09-28 17:51:14,214 - werkzeug - INFO -  * Restarting with stat
+2025-09-28 17:51:21,745 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 17:51:21,932 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 17:51:21,947 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 17:51:21,977 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 17:51:21,990 - werkzeug - WARNING -  * Debugger is active!
+2025-09-28 17:51:21,999 - werkzeug - INFO -  * Debugger PIN: 927-719-380
+2025-09-28 17:51:24,049 - werkzeug - INFO -  * Detected change in 'C:\\Users\\vemul\\Downloads\\Major Project\\Major Project\\backend\\sample_bakcend_code.py', reloading
+2025-09-28 17:51:25,045 - werkzeug - INFO -  * Restarting with stat
+2025-09-28 17:51:32,089 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 17:51:32,247 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 17:51:32,251 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 17:51:32,271 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 17:51:32,283 - werkzeug - WARNING -  * Debugger is active!
+2025-09-28 17:51:32,290 - werkzeug - INFO -  * Debugger PIN: 927-719-380
+2025-09-28 17:52:10,984 - __main__ - WARNING - Firebase dashboard data fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 17:52:10,986 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:52:10] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 17:52:18,683 - __main__ - WARNING - Firebase dashboard data fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 17:52:18,685 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:52:18] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 17:52:36,942 - __main__ - WARNING - Firebase dashboard data fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 17:52:36,943 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:52:36] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 17:52:40,920 - __main__ - WARNING - Firebase dashboard data fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 17:52:40,921 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:52:40] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 17:54:30,916 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:54:30] "GET / HTTP/1.1" 200 -
+2025-09-28 17:54:33,279 - __main__ - WARNING - ML model or scaler not available
+2025-09-28 17:54:33,281 - __main__ - INFO - No anomalies detected
+2025-09-28 17:54:33,511 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:54:33] "POST /data HTTP/1.1" 200 -
+2025-09-28 17:54:37,550 - __main__ - WARNING - ML model or scaler not available
+2025-09-28 17:54:37,550 - __main__ - INFO - No anomalies detected
+2025-09-28 17:54:37,677 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:54:37] "POST /data HTTP/1.1" 200 -
+2025-09-28 17:54:41,733 - __main__ - WARNING - ML model or scaler not available
+2025-09-28 17:54:41,733 - __main__ - INFO - No anomalies detected
+2025-09-28 17:54:41,853 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:54:41] "POST /data HTTP/1.1" 200 -
+2025-09-28 17:54:45,889 - __main__ - WARNING - ML model or scaler not available
+2025-09-28 17:54:45,891 - __main__ - INFO - No anomalies detected
+2025-09-28 17:54:45,973 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:54:45] "POST /data HTTP/1.1" 200 -
+2025-09-28 17:54:50,029 - __main__ - WARNING - ML model or scaler not available
+2025-09-28 17:54:50,030 - __main__ - INFO - No anomalies detected
+2025-09-28 17:54:50,141 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:54:50] "POST /data HTTP/1.1" 200 -
+2025-09-28 17:54:54,204 - __main__ - WARNING - ML model or scaler not available
+2025-09-28 17:54:54,205 - __main__ - WARNING - Anomalies detected: {'high_heart_rate': 'Abnormal BPM detected: 45', 'low_spo2': 'Dangerously low SpO2 detected: 85', 'high_temperature': 'Fever detected: 39.2°C'}
+2025-09-28 17:54:54,349 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:54:54] "POST /data HTTP/1.1" 200 -
+2025-09-28 17:54:58,400 - __main__ - WARNING - ML model or scaler not available
+2025-09-28 17:54:58,400 - __main__ - WARNING - Anomalies detected: {'high_heart_rate': 'Abnormal BPM detected: 130'}
+2025-09-28 17:54:58,479 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:54:58] "POST /data HTTP/1.1" 200 -
+2025-09-28 17:55:02,538 - __main__ - WARNING - ML model or scaler not available
+2025-09-28 17:55:02,539 - __main__ - WARNING - Anomalies detected: {'low_spo2': 'Dangerously low SpO2 detected: 88', 'high_temperature': 'Fever detected: 38.8°C'}
+2025-09-28 17:55:02,628 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:55:02] "POST /data HTTP/1.1" 200 -
+2025-09-28 17:55:06,695 - __main__ - WARNING - ML model or scaler not available
+2025-09-28 17:55:06,696 - __main__ - WARNING - Anomalies detected: {'high_heart_rate': 'Abnormal BPM detected: 140'}
+2025-09-28 17:55:06,780 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:55:06] "POST /data HTTP/1.1" 200 -
+2025-09-28 17:55:10,856 - __main__ - WARNING - ML model or scaler not available
+2025-09-28 17:55:10,858 - __main__ - WARNING - Anomalies detected: {'low_spo2': 'Dangerously low SpO2 detected: 82', 'high_temperature': 'Fever detected: 39.5°C'}
+2025-09-28 17:55:10,934 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:55:10] "POST /data HTTP/1.1" 200 -
+2025-09-28 17:55:15,008 - __main__ - WARNING - ML model or scaler not available
+2025-09-28 17:55:15,009 - __main__ - WARNING - ML model or scaler not available
+2025-09-28 17:55:15,010 - __main__ - INFO - No anomalies detected
+2025-09-28 17:55:15,011 - __main__ - INFO - Prediction result: {'is_anomaly': False, 'reconstruction_error': 0.0, 'threshold': 0.1, 'rule_based_anomalies': {}, 'timestamp': '2025-09-28T17:55:15.011054'}
+2025-09-28 17:55:15,013 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:55:15] "POST /api/predict HTTP/1.1" 200 -
+2025-09-28 17:55:24,349 - werkzeug - INFO -  * Detected change in 'C:\\Users\\vemul\\Downloads\\Major Project\\Major Project\\backend\\sample_bakcend_code.py', reloading
+2025-09-28 17:55:27,207 - werkzeug - INFO -  * Restarting with stat
+2025-09-28 17:55:32,425 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 17:55:32,502 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 17:55:32,505 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 17:55:32,509 - __main__ - INFO - Starting Chrono Vital Aid Backend Server...
+2025-09-28 17:55:32,509 - __main__ - INFO - ML Model Status: Not Available
+2025-09-28 17:55:32,510 - __main__ - INFO - Firebase Status: Connected
+2025-09-28 17:55:32,510 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 17:55:32,516 - werkzeug - WARNING -  * Debugger is active!
+2025-09-28 17:55:32,519 - werkzeug - INFO -  * Debugger PIN: 927-719-380
+2025-09-28 17:55:33,445 - __main__ - WARNING - Firebase dashboard data fetch failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 17:55:33,445 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:55:33] "GET /api/dashboard/summary HTTP/1.1" 200 -
+2025-09-28 17:57:06,404 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 17:57:06,522 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 17:57:06,529 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 17:57:06,534 - __main__ - INFO - Starting Chrono Vital Aid Backend Server...
+2025-09-28 17:57:06,535 - __main__ - INFO - ML Model Status: Not Available
+2025-09-28 17:57:06,535 - __main__ - INFO - Firebase Status: Connected
+2025-09-28 17:57:06,535 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 17:57:06,571 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.10:5000
+2025-09-28 17:57:06,573 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-28 17:57:06,576 - werkzeug - INFO -  * Restarting with stat
+2025-09-28 17:57:10,960 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 17:57:11,080 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 17:57:11,083 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 17:57:11,086 - __main__ - INFO - Starting Chrono Vital Aid Backend Server...
+2025-09-28 17:57:11,086 - __main__ - INFO - ML Model Status: Not Available
+2025-09-28 17:57:11,087 - __main__ - INFO - Firebase Status: Connected
+2025-09-28 17:57:11,087 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 17:57:11,093 - werkzeug - WARNING -  * Debugger is active!
+2025-09-28 17:57:11,096 - werkzeug - INFO -  * Debugger PIN: 927-719-380
+2025-09-28 17:59:15,768 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 17:59:15,880 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 17:59:15,883 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 17:59:15,886 - __main__ - INFO - Starting Chrono Vital Aid Backend Server...
+2025-09-28 17:59:15,886 - __main__ - INFO - ML Model Status: Not Available
+2025-09-28 17:59:15,887 - __main__ - INFO - Firebase Status: Connected
+2025-09-28 17:59:15,887 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 17:59:15,909 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.10:5000
+2025-09-28 17:59:15,909 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-28 17:59:15,911 - werkzeug - INFO -  * Restarting with stat
+2025-09-28 17:59:20,302 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 17:59:20,421 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 17:59:20,424 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 17:59:20,428 - __main__ - INFO - Starting Chrono Vital Aid Backend Server...
+2025-09-28 17:59:20,428 - __main__ - INFO - ML Model Status: Not Available
+2025-09-28 17:59:20,428 - __main__ - INFO - Firebase Status: Connected
+2025-09-28 17:59:20,429 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 17:59:20,437 - werkzeug - WARNING -  * Debugger is active!
+2025-09-28 17:59:20,443 - werkzeug - INFO -  * Debugger PIN: 927-719-380
+2025-09-28 17:59:55,546 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 17:59:55] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2025-09-28 18:00:11,869 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:00:11] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:00:36,700 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:00:36] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:00:37,991 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:00:37] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:00:38,472 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:00:38] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:00:38,740 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:00:38] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:00:39,007 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:00:39] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:00:39,241 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:00:39] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:00:39,736 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:00:39] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:00:40,000 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:00:40] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:00:40,284 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:00:40] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:01:00,778 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:01:00] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2025-09-28 18:03:01,416 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:03:01] "GET / HTTP/1.1" 200 -
+2025-09-28 18:03:08,440 - __main__ - WARNING - Firebase user check failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 18:03:08,492 - __main__ - ERROR - Firebase user creation failed: 404 The database (default) does not exist for project patientmonitoring-7a475 Please visit https://console.cloud.google.com/datastore/setup?project=patientmonitoring-7a475 to add a Cloud Datastore or Cloud Firestore database. 
+2025-09-28 18:03:08,493 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:03:08] "[35m[1mPOST /api/auth/signup HTTP/1.1[0m" 500 -
+2025-09-28 18:07:33,203 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 18:07:33,446 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 18:07:33,451 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 18:07:33,456 - __main__ - INFO - Starting Chrono Vital Aid Backend Server...
+2025-09-28 18:07:33,456 - __main__ - INFO - ML Model Status: Not Available
+2025-09-28 18:07:33,456 - __main__ - INFO - Firebase Status: Connected
+2025-09-28 18:07:33,457 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 18:07:33,495 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.10:5000
+2025-09-28 18:07:33,496 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-28 18:07:33,499 - werkzeug - INFO -  * Restarting with stat
+2025-09-28 18:07:37,209 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 18:07:37,329 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 18:07:37,332 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 18:07:37,335 - __main__ - INFO - Starting Chrono Vital Aid Backend Server...
+2025-09-28 18:07:37,336 - __main__ - INFO - ML Model Status: Not Available
+2025-09-28 18:07:37,336 - __main__ - INFO - Firebase Status: Connected
+2025-09-28 18:07:37,337 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 18:07:37,342 - werkzeug - WARNING -  * Debugger is active!
+2025-09-28 18:07:37,346 - werkzeug - INFO -  * Debugger PIN: 927-719-380
+2025-09-28 18:08:07,873 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:08:07] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:08:54,580 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:08:54] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:11:52,872 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 18:11:52,974 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 18:11:52,976 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 18:11:52,980 - __main__ - INFO - Starting Chrono Vital Aid Backend Server...
+2025-09-28 18:11:52,981 - __main__ - INFO - ML Model Status: Not Available
+2025-09-28 18:11:52,981 - __main__ - INFO - Firebase Status: Connected
+2025-09-28 18:11:52,981 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 18:11:52,998 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.10:5000
+2025-09-28 18:11:52,998 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-28 18:11:53,000 - werkzeug - INFO -  * Restarting with stat
+2025-09-28 18:11:56,643 - __main__ - INFO - Loading ML model and artifacts...
+2025-09-28 18:11:56,744 - __main__ - ERROR - Error loading ML model: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+2025-09-28 18:11:56,748 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_bakcend_code.py", line 75, in <module>
+    model = load_model('lstm_model.h5')
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        filepath,
+        ^^^^^^^^^
+    ...<2 lines>...
+        safe_mode=safe_mode,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 159, in load_model_from_hdf5
+    **saving_utils.compile_args_from_training_config(
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        training_config, custom_objects
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 143, in compile_args_from_training_config
+    loss = _deserialize_nested_config(losses.deserialize, loss_config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\legacy\saving\saving_utils.py", line 202, in _deserialize_nested_config
+    return deserialize_fn(config)
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\losses\__init__.py", line 155, in deserialize
+    return serialization_lib.deserialize_keras_object(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        name,
+        ^^^^^
+        module_objects=ALL_OBJECTS_DICT,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        custom_objects=custom_objects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 590, in deserialize_keras_object
+    return deserialize_keras_object(
+        serialize_with_public_fn(
+    ...<2 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 693, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+        fn_name,
+    ...<4 lines>...
+        custom_objects=custom_objects,
+    )
+  File "C:\Users\vemul\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\saving\serialization_lib.py", line 825, in _retrieve_class_or_fn
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Could not deserialize 'keras.metrics.mae' because it is not a KerasSaveable subclass
+
+2025-09-28 18:11:56,751 - __main__ - INFO - Starting Chrono Vital Aid Backend Server...
+2025-09-28 18:11:56,752 - __main__ - INFO - ML Model Status: Not Available
+2025-09-28 18:11:56,752 - __main__ - INFO - Firebase Status: Connected
+2025-09-28 18:11:56,753 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-09-28 18:11:56,758 - werkzeug - WARNING -  * Debugger is active!
+2025-09-28 18:11:56,765 - werkzeug - INFO -  * Debugger PIN: 927-719-380
+2025-09-28 18:12:42,264 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:12:42] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:15:31,517 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:15:31] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:15:32,786 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:15:32] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:15:33,270 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:15:33] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:15:33,519 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:15:33] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:15:33,874 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:15:33] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:15:34,320 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:15:34] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:15:34,572 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:15:34] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:15:34,988 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:15:34] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:15:35,253 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:15:35] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:15:35,692 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:15:35] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-09-28 18:15:36,251 - werkzeug - INFO - 127.0.0.1 - - [28/Sep/2025 18:15:36] "OPTIONS /api/auth/signup HTTP/1.1" 200 -
+2025-10-03 02:37:37,410 - __main__ - INFO - Loading ML model and artifacts...
+2025-10-03 02:37:37,461 - __main__ - ERROR - Error loading ML model: Error when deserializing class 'InputLayer' using config={'batch_shape': [None, 100, 4], 'dtype': 'float32', 'sparse': False, 'ragged': False, 'name': 'input_layer'}.
+
+Exception encountered: Unrecognized keyword arguments: ['batch_shape']
+2025-10-03 02:37:37,462 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_backend_code.py", line 76, in <module>
+    model = load_model('lstm_model.h5')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\.venv\Lib\site-packages\keras\src\saving\saving_api.py", line 262, in load_model
+    return legacy_sm_saving_lib.load_model(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\.venv\Lib\site-packages\keras\src\utils\traceback_utils.py", line 70, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\.venv\Lib\site-packages\keras\src\engine\base_layer.py", line 870, in from_config
+    raise TypeError(
+TypeError: Error when deserializing class 'InputLayer' using config={'batch_shape': [None, 100, 4], 'dtype': 'float32', 'sparse': False, 'ragged': False, 'name': 'input_layer'}.
+
+Exception encountered: Unrecognized keyword arguments: ['batch_shape']
+
+2025-10-03 02:37:37,465 - __main__ - INFO - Starting Chrono Vital Aid Backend Server...
+2025-10-03 02:37:37,465 - __main__ - INFO - ML Model Status: Not Available
+2025-10-03 02:37:37,465 - __main__ - INFO - Firebase Status: Connected
+2025-10-03 02:37:37,465 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-10-03 02:37:37,506 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.11:5000
+2025-10-03 02:37:37,507 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-03 02:37:37,509 - werkzeug - INFO -  * Restarting with stat
+2025-10-03 02:37:44,306 - __main__ - INFO - Loading ML model and artifacts...
+2025-10-03 02:37:44,319 - __main__ - ERROR - Error loading ML model: Error when deserializing class 'InputLayer' using config={'batch_shape': [None, 100, 4], 'dtype': 'float32', 'sparse': False, 'ragged': False, 'name': 'input_layer'}.
+
+Exception encountered: Unrecognized keyword arguments: ['batch_shape']
+2025-10-03 02:37:44,321 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_backend_code.py", line 76, in <module>
+    model = load_model('lstm_model.h5')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\.venv\Lib\site-packages\keras\src\saving\saving_api.py", line 262, in load_model
+    return legacy_sm_saving_lib.load_model(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\.venv\Lib\site-packages\keras\src\utils\traceback_utils.py", line 70, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\.venv\Lib\site-packages\keras\src\engine\base_layer.py", line 870, in from_config
+    raise TypeError(
+TypeError: Error when deserializing class 'InputLayer' using config={'batch_shape': [None, 100, 4], 'dtype': 'float32', 'sparse': False, 'ragged': False, 'name': 'input_layer'}.
+
+Exception encountered: Unrecognized keyword arguments: ['batch_shape']
+
+2025-10-03 02:37:44,322 - __main__ - INFO - Starting Chrono Vital Aid Backend Server...
+2025-10-03 02:37:44,324 - __main__ - INFO - ML Model Status: Not Available
+2025-10-03 02:37:44,324 - __main__ - INFO - Firebase Status: Connected
+2025-10-03 02:37:44,324 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-10-03 02:37:44,332 - werkzeug - WARNING -  * Debugger is active!
+2025-10-03 02:37:44,348 - werkzeug - INFO -  * Debugger PIN: 994-535-539
+2025-10-03 02:39:45,116 - werkzeug - INFO -  * Detected change in 'C:\\Users\\vemul\\Downloads\\Major Project\\Major Project\\backend\\sample_backend_code.py', reloading
+2025-10-03 02:39:45,939 - werkzeug - INFO -  * Restarting with stat
+2025-10-03 02:39:51,659 - __main__ - INFO - Loading ML model and artifacts...
+2025-10-03 02:39:51,674 - __main__ - ERROR - Error loading ML model: Error when deserializing class 'InputLayer' using config={'batch_shape': [None, 100, 4], 'dtype': 'float32', 'sparse': False, 'ragged': False, 'name': 'input_layer'}.
+
+Exception encountered: Unrecognized keyword arguments: ['batch_shape']
+2025-10-03 02:39:51,707 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\backend\sample_backend_code.py", line 77, in <module>
+    CORS(app, resources={r"/api/": {"origins": "*"}})
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\.venv\Lib\site-packages\keras\src\saving\saving_api.py", line 262, in load_model
+    return legacy_sm_saving_lib.load_model(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\.venv\Lib\site-packages\keras\src\utils\traceback_utils.py", line 70, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "C:\Users\vemul\Downloads\Major Project\Major Project\.venv\Lib\site-packages\keras\src\engine\base_layer.py", line 870, in from_config
+    raise TypeError(
+TypeError: Error when deserializing class 'InputLayer' using config={'batch_shape': [None, 100, 4], 'dtype': 'float32', 'sparse': False, 'ragged': False, 'name': 'input_layer'}.
+
+Exception encountered: Unrecognized keyword arguments: ['batch_shape']
+
+2025-10-03 02:39:51,710 - __main__ - INFO - Starting Chrono Vital Aid Backend Server...
+2025-10-03 02:39:51,710 - __main__ - INFO - ML Model Status: Not Available
+2025-10-03 02:39:51,710 - __main__ - INFO - Firebase Status: Connected
+2025-10-03 02:39:51,710 - __main__ - INFO - Anomaly Threshold: 0.1000
+2025-10-03 02:39:51,720 - werkzeug - WARNING -  * Debugger is active!
+2025-10-03 02:39:51,726 - werkzeug - INFO -  * Debugger PIN: 994-535-539
+2025-10-03 02:40:54,372 - werkzeug - INFO -  * Detected change in 'C:\\Users\\vemul\\Downloads\\Major Project\\Major Project\\backend\\sample_backend_code.py', reloading
+2025-10-03 02:40:54,887 - werkzeug - INFO -  * Restarting with stat
